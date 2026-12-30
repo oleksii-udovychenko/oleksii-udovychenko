@@ -1,6 +1,6 @@
 # Oleksii Udovychenko
 
-I build secure platforms as a backend engineer. In my own time I contribute to open-source identity, authorization and security projects. These contributions are personal, made on my own time, and the views in them are my own.
+I build secure platforms as a backend engineer. In my own time I contribute to open-source security and cloud infrastructure projects. These contributions are personal, made on my own time, and the views in them are my own.
 
 - [Merged pull requests](https://github.com/search?q=author%3Aoleksii-udovychenko+is%3Apr+is%3Amerged+-user%3Aoleksii-udovychenko&type=pullrequests&s=updated&o=desc)
 - [Open pull requests](https://github.com/search?q=author%3Aoleksii-udovychenko+is%3Apr+is%3Aopen+-user%3Aoleksii-udovychenko&type=pullrequests&s=updated&o=desc)
